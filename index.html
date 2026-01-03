@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Badal Raj | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-blue: #0077ff;
+            --soft-bg: #f8faff;
+            --text-dark: #1e293b;
+            --text-light: #64748b;
+            --glass-bg: rgba(255, 255, 255, 0.8);
+            --card-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--soft-bg);
+            margin: 0;
+            line-height: 1.6;
+            color: var(--text-dark);
+            scroll-behavior: smooth;
+        }
+
+        /* Modern Navigation */
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            padding: 15px 0;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            margin: 0 15px;
+            color: var(--text-dark);
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--primary-blue);
+        }
+
+        /* Hero Section */
+        header {
+            padding: 100px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #ffffff 0%, #eef2f7 100%);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin: 0;
+            letter-spacing: -1px;
+            background: linear-gradient(to right, #2c3e50, #0077ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: var(--text-light);
+            margin-top: 10px;
+        }
+
+        /* Sections and Cards */
+        section {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 40px;
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: var(--card-shadow);
+            border: 1px solid rgba(0,0,0,0.02);
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            color: var(--text-dark);
+        }
+
+        h2::after {
+            content: "";
+            height: 4px;
+            width: 50px;
+            background: var(--primary-blue);
+            display: inline-block;
+            margin-left: 15px;
+            border-radius: 10px;
+        }
+
+        /* Skills Grid Layout */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 15px;
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills-grid li {
+            background: #f1f5f9;
+            padding: 10px;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--primary-blue);
+            transition: transform 0.2s;
+        }
+
+        .skills-grid li:hover {
+            transform: translateY(-3px);
+            background: #e0e7ff;
+        }
+
+        /* Better Form Design */
+        form input, form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 8px;
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+            background: #f8fafc;
+            box-sizing: border-box; /* Fixes padding issues */
+        }
+
+        form input:focus {
+            outline: 2px solid #0077ff44;
+            border-color: var(--primary-blue);
+        }
+
+        form input[type="submit"] {
+            background-color: var(--primary-blue);
+            color: white;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            width: auto;
+            padding: 12px 30px;
+            margin-top: 20px;
+            transition: opacity 0.3s;
+        }
+
+        form input[type="submit"]:hover {
+            opacity: 0.9;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            section { width: 90%; padding: 20px; }
+            header h1 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#feedback">Feedback</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<header>
+    <h1>Badal Raj</h1>
+    <p>BTech CSE • 1st Year Student</p>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I am <strong>Badal Raj</strong>, a first-year Computer Science Engineering student. I am passionate about learning modern web technologies and solving real-world problems through code.</p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <ul class="skills-grid">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>C Programming</li>
+        <li>Problem Solving</li>
+        <li>UI Design</li>
+    </ul>
+</section>
+
+<section id="feedback">
+    <h2>Feedback Form</h2>
+    <form>
+        <label>Name</label>
+        <input type="text" placeholder="Enter your name">
+
+        <label style="display:block; margin-top:15px;">Email</label>
+        <input type="email" placeholder="Enter your email">
+
+        <label style="display:block; margin-top:15px;">Your Feedback</label>
+        <textarea rows="4" placeholder="How can I improve?"></textarea>
+
+        <label style="display:block; margin-top:15px;">Rating (0 to 10)</label>
+        <input type="range" min="0" max="10">
+
+        <input type="submit" value="Send Message">
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2026 Badal Raj | Crafted with Passion</p>
+</footer>
+
+</body>
+</html>
